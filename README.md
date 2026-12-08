@@ -1,1 +1,3 @@
-"Olá! Esse projeto ensina você a usar o Git!"
+"Aprendendo commit, branch, merge e clone"
+
+Isso é uma alteração
